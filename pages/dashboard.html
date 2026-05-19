@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — EventFlow</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="../index.html" class="logo">
+            <span class="logo-mark"></span>
+            EventFlow
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="#" class="btn btn-ghost">M. Easterbrook</a>
+            <a href="create-event.html" class="btn btn-primary">+ New event</a>
+        </div>
+    </div>
+</nav>
+
+<div class="dashboard">
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <h6>Workspace</h6>
+            <ul class="sidebar-nav">
+                <li><a href="dashboard.html" class="active">Overview</a></li>
+                <li><a href="events.html">My events</a></li>
+                <li><a href="calendar.html">Calendar</a></li>
+                <li><a href="reports.html">Analytics</a></li>
+            </ul>
+        </div>
+        <div class="sidebar-section">
+            <h6>Manage</h6>
+            <ul class="sidebar-nav">
+                <li><a href="tickets.html">Tickets &amp; orders</a></li>
+                <li><a href="marketing.html">Marketing</a></li>
+                <li><a href="checkin.html">Check-in</a></li>
+                <li><a href="agenda.html">Sessions</a></li>
+                <li><a href="engagement.html">Engagement</a></li>
+            </ul>
+        </div>
+        <div class="sidebar-section">
+            <h6>Account</h6>
+            <ul class="sidebar-nav">
+                <li><a href="integrations.html">Integrations</a></li>
+                <li><a href="#">Team members</a></li>
+                <li><a href="#">Billing</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="dashboard-header">
+            <div>
+                <span class="eyebrow">Workspace · Atlas Conferences</span>
+                <h2 style="margin-top: 0.5rem;">Good morning, Marigold.</h2>
+            </div>
+            <div style="display: flex; gap: 0.5rem;">
+                <button class="btn btn-secondary">Export report</button>
+                <a href="create-event.html" class="btn btn-primary">+ New event</a>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-row">
+            <div class="stat-card">
+                <div class="stat-label">Tickets sold · 30d</div>
+                <div class="stat-value">1,847</div>
+                <div class="stat-change">&uarr; 23.4% vs last month</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Gross revenue · 30d</div>
+                <div class="stat-value">$248k</div>
+                <div class="stat-change">&uarr; 18.1% vs last month</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Active events</div>
+                <div class="stat-value">12</div>
+                <div class="stat-change">3 launching this week</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Page views · 7d</div>
+                <div class="stat-value">42.1k</div>
+                <div class="stat-change negative">&darr; 4.2% vs last week</div>
+            </div>
+        </div>
+
+        <!-- My events table -->
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin: var(--space-lg) 0 var(--space-md);">
+            <div>
+                <span class="eyebrow">Active events</span>
+                <h3 style="margin-top: 0.5rem; font-size: 1.5rem;">Currently selling</h3>
+            </div>
+            <a href="events.html" style="font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--accent);">View all &rarr;</a>
+        </div>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Event</th>
+                        <th>Date</th>
+                        <th>Sold</th>
+                        <th>Capacity</th>
+                        <th>Revenue</th>
+                        <th>Status</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-name">Southern Software Summit</td>
+                        <td>14 Jun 2026</td>
+                        <td>847</td>
+                        <td>1,200</td>
+                        <td>$398,420</td>
+                        <td><span class="badge badge-success">On sale</span></td>
+                        <td><a href="event-detail.html">Manage &rarr;</a></td>
+                    </tr>
+                    <tr>
+                        <td class="col-name">Typography Intensive</td>
+                        <td>22 Jun 2026</td>
+                        <td>24</td>
+                        <td>24</td>
+                        <td>$5,280</td>
+                        <td><span class="badge badge-warning">Sold out</span></td>
+                        <td><a href="event-detail.html">Manage &rarr;</a></td>
+                    </tr>
+                    <tr>
+                        <td class="col-name">Founders Roundtable IX</td>
+                        <td>03 Jul 2026</td>
+                        <td>18</td>
+                        <td>30</td>
+                        <td>By invite</td>
+                        <td><span class="badge badge-info">By invite</span></td>
+                        <td><a href="event-detail.html">Manage &rarr;</a></td>
+                    </tr>
+                    <tr>
+                        <td class="col-name">Antipodes Literary Festival</td>
+                        <td>10 Jul 2026</td>
+                        <td>340</td>
+                        <td>800</td>
+                        <td>$32,300</td>
+                        <td><span class="badge badge-success">On sale</span></td>
+                        <td><a href="event-detail.html">Manage &rarr;</a></td>
+                    </tr>
+                    <tr>
+                        <td class="col-name">Coastal Wellness Retreat</td>
+                        <td>17 Jul 2026</td>
+                        <td>62</td>
+                        <td>120</td>
+                        <td>$9,920</td>
+                        <td><span class="badge badge-success">On sale</span></td>
+                        <td><a href="event-detail.html">Manage &rarr;</a></td>
+                    </tr>
+                    <tr>
+                        <td class="col-name">Strategic Storytelling (cohort 12)</td>
+                        <td>02 Aug 2026</td>
+                        <td>54</td>
+                        <td>80</td>
+                        <td>$29,160</td>
+                        <td><span class="badge badge-neutral">Draft</span></td>
+                        <td><a href="event-detail.html">Manage &rarr;</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Recent orders -->
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin: var(--space-lg) 0 var(--space-md);">
+            <div>
+                <span class="eyebrow">Recent orders</span>
+                <h3 style="margin-top: 0.5rem; font-size: 1.5rem;">Latest ticket purchases</h3>
+            </div>
+            <a href="#" style="font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--accent);">All orders &rarr;</a>
+        </div>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Order</th>
+                        <th>Attendee</th>
+                        <th>Event</th>
+                        <th>Ticket</th>
+                        <th>Amount</th>
+                        <th>When</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-name">#A7-4421</td>
+                        <td>Elena Marchetti</td>
+                        <td>Southern Software Summit</td>
+                        <td>Full Pass</td>
+                        <td>$485</td>
+                        <td>2 minutes ago</td>
+                    </tr>
+                    <tr>
+                        <td class="col-name">#A7-4420</td>
+                        <td>James O'Sullivan</td>
+                        <td>Southern Software Summit</td>
+                        <td>Single Day</td>
+                        <td>$185</td>
+                        <td>14 minutes ago</td>
+                    </tr>
+                    <tr>
+                        <td class="col-name">#A7-4419</td>
+                        <td>Priya Raghavan</td>
+                        <td>Coastal Wellness Retreat</td>
+                        <td>Standard</td>
+                        <td>$160</td>
+                        <td>32 minutes ago</td>
+                    </tr>
+                    <tr>
+                        <td class="col-name">#A7-4418</td>
+                        <td>Mateo Ferreira</td>
+                        <td>Southern Software Summit</td>
+                        <td>Patron</td>
+                        <td>$1,250</td>
+                        <td>1 hour ago</td>
+                    </tr>
+                    <tr>
+                        <td class="col-name">#A7-4417</td>
+                        <td>Halinka Brzezinski</td>
+                        <td>Antipodes Literary Festival</td>
+                        <td>Full Weekend</td>
+                        <td>$95</td>
+                        <td>2 hours ago</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

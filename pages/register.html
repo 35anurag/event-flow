@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create account — EventFlow</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="auth-body">
+
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="../index.html" class="logo">
+            <span class="logo-mark"></span>
+            EventFlow
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-ghost">Sign in</a>
+        </div>
+    </div>
+</nav>
+
+<section class="auth-wrap">
+    <div class="auth-card">
+        <span class="eyebrow">Start here</span>
+        <h1>Create your <span class="italic">EventFlow</span> account.</h1>
+        <p class="auth-lede">Free for the first event of every workspace. No card required to start &mdash; we ask only when you publish a ticketed event.</p>
+
+        <form class="auth-form">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label class="form-label" for="first">First name</label>
+                    <input type="text" id="first" class="form-input" placeholder="Imogen">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="last">Last name</label>
+                    <input type="text" id="last" class="form-input" placeholder="Westwood">
+                </div>
+                <div class="form-group full">
+                    <label class="form-label" for="email">Work email</label>
+                    <input type="email" id="email" class="form-input" placeholder="you@studio.com.au">
+                    <p class="form-help">We'll send a verification link before your first event publishes.</p>
+                </div>
+                <div class="form-group full">
+                    <label class="form-label" for="org">Organization</label>
+                    <input type="text" id="org" class="form-input" placeholder="Bellbird Studio">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="role">Your role</label>
+                    <select id="role" class="form-select">
+                        <option>Founder &middot; owner</option>
+                        <option>Programme director</option>
+                        <option>Producer</option>
+                        <option>Marketing lead</option>
+                        <option>Operations</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="country">Country</label>
+                    <select id="country" class="form-select">
+                        <option>Australia</option>
+                        <option>New Zealand</option>
+                        <option>Japan</option>
+                        <option>Singapore</option>
+                        <option>United Kingdom</option>
+                        <option>United States</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group full">
+                    <label class="form-label" for="password">Choose a password</label>
+                    <input type="password" id="password" class="form-input" placeholder="At least twelve characters">
+                    <p class="form-help">Twelve characters or more. We check it against the Have I Been Pwned database before accepting it.</p>
+                </div>
+                <div class="form-group full form-check-row">
+                    <label class="check-row">
+                        <input type="checkbox" checked>
+                        <span>I agree to the <a href="#">terms of service</a> and the <a href="#">privacy notice</a>.</span>
+                    </label>
+                </div>
+                <div class="form-group full form-check-row">
+                    <label class="check-row">
+                        <input type="checkbox">
+                        <span>Send me the monthly EventFlow Quarterly &mdash; long-form interviews with people running interesting gatherings.</span>
+                    </label>
+                </div>
+                <div class="form-group full">
+                    <a href="dashboard.html" class="btn btn-primary btn-block btn-arrow">Create my account</a>
+                </div>
+            </div>
+        </form>
+
+        <p class="auth-foot">
+            Already have an account? <a href="login.html">Sign in &rarr;</a>
+        </p>
+    </div>
+
+    <aside class="auth-aside">
+        <span class="eyebrow eyebrow-light">A short list</span>
+        <h3 class="aside-h">What you get on day one.</h3>
+        <ul class="aside-list">
+            <li>
+                <span class="aside-num">01</span>
+                <div>
+                    <h5>One event, on the house</h5>
+                    <p>Up to 100 attendees, every feature unlocked.</p>
+                </div>
+            </li>
+            <li>
+                <span class="aside-num">02</span>
+                <div>
+                    <h5>Branded checkout</h5>
+                    <p>Your typography, your palette, your domain.</p>
+                </div>
+            </li>
+            <li>
+                <span class="aside-num">03</span>
+                <div>
+                    <h5>Real onboarding</h5>
+                    <p>Sixty minutes with a human, scheduled the week you sign up.</p>
+                </div>
+            </li>
+            <li>
+                <span class="aside-num">04</span>
+                <div>
+                    <h5>Migration help</h5>
+                    <p>Coming from another platform? We move the data for you.</p>
+                </div>
+            </li>
+        </ul>
+    </aside>
+</section>
+
+</body>
+</html>

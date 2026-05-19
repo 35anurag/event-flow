@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics &amp; Reporting — EventFlow</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="../index.html" class="logo">
+            <span class="logo-mark"></span>
+            EventFlow
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-ghost">Sign in</a>
+            <a href="create-event.html" class="btn btn-primary">Create event</a>
+        </div>
+    </div>
+</nav>
+
+<section class="page-header">
+    <div class="container">
+        <span class="eyebrow">Analytics &amp; reporting</span>
+        <h1>The data behind <span class="italic">the room</span>.</h1>
+        <p class="lede">Revenue, attendance, session ratings, and the long tail of attendee behaviour &mdash; every figure exportable, every figure auditable.</p>
+        <div class="filter-bar">
+            <span class="eyebrow eyebrow-static">Showing</span>
+            <span class="tag tag-active">Southern Software Summit 2026</span>
+            <span class="tag">Last 30 days</span>
+            <span class="tag">All channels</span>
+            <a href="#" class="btn btn-ghost btn-sm">Export CSV</a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="stats-row">
+            <div class="stat-card">
+                <span class="eyebrow">Gross revenue</span>
+                <div class="stat-number">$284,650</div>
+                <p class="stat-label"><span class="delta delta-up">+18.4%</span> vs. last edition</p>
+            </div>
+            <div class="stat-card">
+                <span class="eyebrow">Tickets sold</span>
+                <div class="stat-number">847</div>
+                <p class="stat-label"><span class="delta delta-up">+12.1%</span> vs. last edition</p>
+            </div>
+            <div class="stat-card">
+                <span class="eyebrow">Average order</span>
+                <div class="stat-number">$336</div>
+                <p class="stat-label"><span class="delta delta-up">+5.6%</span> vs. last edition</p>
+            </div>
+            <div class="stat-card">
+                <span class="eyebrow">No-show rate</span>
+                <div class="stat-number">8.2%</div>
+                <p class="stat-label"><span class="delta delta-down">-2.1pp</span> vs. last edition</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="chart-grid">
+            <div class="chart-panel chart-wide">
+                <div class="chart-head">
+                    <div>
+                        <span class="eyebrow">Revenue over time</span>
+                        <h4>Daily gross, last twelve weeks</h4>
+                    </div>
+                    <div class="chart-legend">
+                        <span class="legend-item"><span class="swatch swatch-ink"></span> Full pass</span>
+                        <span class="legend-item"><span class="swatch swatch-accent"></span> Single day</span>
+                        <span class="legend-item"><span class="swatch swatch-sage"></span> Patron</span>
+                    </div>
+                </div>
+                <div class="bar-chart">
+                    <div class="bar" style="height: 22%;"><span class="bar-label">W1</span></div>
+                    <div class="bar" style="height: 28%;"><span class="bar-label">W2</span></div>
+                    <div class="bar" style="height: 34%;"><span class="bar-label">W3</span></div>
+                    <div class="bar" style="height: 31%;"><span class="bar-label">W4</span></div>
+                    <div class="bar" style="height: 42%;"><span class="bar-label">W5</span></div>
+                    <div class="bar" style="height: 48%;"><span class="bar-label">W6</span></div>
+                    <div class="bar" style="height: 56%;"><span class="bar-label">W7</span></div>
+                    <div class="bar" style="height: 52%;"><span class="bar-label">W8</span></div>
+                    <div class="bar" style="height: 64%;"><span class="bar-label">W9</span></div>
+                    <div class="bar" style="height: 78%;"><span class="bar-label">W10</span></div>
+                    <div class="bar bar-accent" style="height: 92%;"><span class="bar-label">W11</span></div>
+                    <div class="bar bar-accent" style="height: 88%;"><span class="bar-label">W12</span></div>
+                </div>
+                <div class="chart-foot">
+                    <span>Peak: Week 11 &middot; $42,180 gross</span>
+                    <span>Sum: $284,650 across twelve weeks</span>
+                </div>
+            </div>
+
+            <div class="chart-panel">
+                <div class="chart-head">
+                    <div>
+                        <span class="eyebrow">Ticket mix</span>
+                        <h4>By revenue share</h4>
+                    </div>
+                </div>
+                <div class="donut-chart">
+                    <svg class="donut-svg" viewBox="0 0 120 120">
+                        <circle cx="60" cy="60" r="46" fill="none" stroke="var(--paper)" stroke-width="20"/>
+                        <circle cx="60" cy="60" r="46" fill="none" stroke="#1a1a1a" stroke-width="20"
+                                stroke-dasharray="158 289" stroke-dashoffset="0" transform="rotate(-90 60 60)"/>
+                        <circle cx="60" cy="60" r="46" fill="none" stroke="#c4633a" stroke-width="20"
+                                stroke-dasharray="87 289" stroke-dashoffset="-158" transform="rotate(-90 60 60)"/>
+                        <circle cx="60" cy="60" r="46" fill="none" stroke="#9aa384" stroke-width="20"
+                                stroke-dasharray="44 289" stroke-dashoffset="-245" transform="rotate(-90 60 60)"/>
+                    </svg>
+                    <ul class="donut-legend">
+                        <li><span class="donut-swatch swatch-ink"></span> Full pass <strong>54.7%</strong></li>
+                        <li><span class="donut-swatch swatch-accent"></span> Single day <strong>30.1%</strong></li>
+                        <li><span class="donut-swatch swatch-sage"></span> Patron <strong>15.2%</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="chart-grid">
+            <div class="chart-panel">
+                <div class="chart-head">
+                    <div>
+                        <span class="eyebrow">Acquisition channels</span>
+                        <h4>Where the ticket buyers come from</h4>
+                    </div>
+                </div>
+                <table class="data-table data-table-compact">
+                    <thead>
+                    <tr>
+                        <th>Channel</th>
+                        <th>Visitors</th>
+                        <th>Buyers</th>
+                        <th>Conv.</th>
+                        <th>Revenue</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td>Direct &middot; mailing list</td>
+                        <td>4,210</td>
+                        <td>312</td>
+                        <td>7.41%</td>
+                        <td>$112,840</td>
+                    </tr>
+                    <tr>
+                        <td>Organic search</td>
+                        <td>6,884</td>
+                        <td>198</td>
+                        <td>2.88%</td>
+                        <td>$64,210</td>
+                    </tr>
+                    <tr>
+                        <td>Speaker referrals</td>
+                        <td>1,720</td>
+                        <td>164</td>
+                        <td>9.53%</td>
+                        <td>$58,920</td>
+                    </tr>
+                    <tr>
+                        <td>Partner press</td>
+                        <td>2,340</td>
+                        <td>92</td>
+                        <td>3.93%</td>
+                        <td>$32,180</td>
+                    </tr>
+                    <tr>
+                        <td>Social &middot; LinkedIn</td>
+                        <td>3,180</td>
+                        <td>54</td>
+                        <td>1.70%</td>
+                        <td>$11,420</td>
+                    </tr>
+                    <tr>
+                        <td>Social &middot; Bluesky</td>
+                        <td>1,920</td>
+                        <td>27</td>
+                        <td>1.41%</td>
+                        <td>$5,080</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="chart-panel">
+                <div class="chart-head">
+                    <div>
+                        <span class="eyebrow">Session ratings</span>
+                        <h4>Highest rated, day one</h4>
+                    </div>
+                </div>
+                <ul class="rating-list">
+                    <li>
+                        <div class="rating-row">
+                            <span class="rating-title">Building under constraint &mdash; opening keynote</span>
+                            <span class="rating-score">4.92</span>
+                        </div>
+                        <div class="poll-bar"><div class="poll-fill" style="width: 98%;"></div></div>
+                        <span class="rating-meta">421 responses &middot; M. Easterbrook</span>
+                    </li>
+                    <li>
+                        <div class="rating-row">
+                            <span class="rating-title">The unbundling of design systems</span>
+                            <span class="rating-score">4.78</span>
+                        </div>
+                        <div class="poll-bar"><div class="poll-fill" style="width: 95%;"></div></div>
+                        <span class="rating-meta">312 responses &middot; I. Westwood</span>
+                    </li>
+                    <li>
+                        <div class="rating-row">
+                            <span class="rating-title">Editorial typography for the screen</span>
+                            <span class="rating-score">4.71</span>
+                        </div>
+                        <div class="poll-bar"><div class="poll-fill" style="width: 94%;"></div></div>
+                        <span class="rating-meta">280 responses &middot; H. Tanaka</span>
+                    </li>
+                    <li>
+                        <div class="rating-row">
+                            <span class="rating-title">Pricing for niche audiences</span>
+                            <span class="rating-score">4.64</span>
+                        </div>
+                        <div class="poll-bar"><div class="poll-fill" style="width: 92%;"></div></div>
+                        <span class="rating-meta">261 responses &middot; S. Holloway</span>
+                    </li>
+                    <li>
+                        <div class="rating-row">
+                            <span class="rating-title">Hiring your first ten</span>
+                            <span class="rating-score">4.52</span>
+                        </div>
+                        <div class="poll-bar"><div class="poll-fill" style="width: 90%;"></div></div>
+                        <span class="rating-meta">198 responses &middot; A. Mitchell-Pereira</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-paper">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Saved reports</span>
+            <h2>Reusable views, <span class="italic">scheduled to your inbox</span>.</h2>
+        </div>
+
+        <table class="data-table">
+            <thead>
+            <tr>
+                <th>Report</th>
+                <th>Cadence</th>
+                <th>Format</th>
+                <th>Recipients</th>
+                <th>Last run</th>
+                <th></th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>Weekly revenue snapshot</strong><br><span class="muted">Gross, refunds, net by ticket type</span></td>
+                <td>Monday, 09:00 ACST</td>
+                <td>PDF + CSV</td>
+                <td>4 people</td>
+                <td>13 May 2026</td>
+                <td><a href="#" class="link">Edit</a></td>
+            </tr>
+            <tr>
+                <td><strong>Daily check-in report</strong><br><span class="muted">Throughput by hour, no-shows</span></td>
+                <td>Daily, 23:30 ACST</td>
+                <td>CSV</td>
+                <td>2 people</td>
+                <td>17 May 2026</td>
+                <td><a href="#" class="link">Edit</a></td>
+            </tr>
+            <tr>
+                <td><strong>Speaker honorarium ledger</strong><br><span class="muted">Per speaker, per session</span></td>
+                <td>End of event</td>
+                <td>PDF</td>
+                <td>Finance team</td>
+                <td>Pending</td>
+                <td><a href="#" class="link">Edit</a></td>
+            </tr>
+            <tr>
+                <td><strong>Sponsor performance</strong><br><span class="muted">Impressions, scans, leads</span></td>
+                <td>Weekly</td>
+                <td>PDF</td>
+                <td>Per sponsor</td>
+                <td>12 May 2026</td>
+                <td><a href="#" class="link">Edit</a></td>
+            </tr>
+            <tr>
+                <td><strong>Post-event NPS roll-up</strong><br><span class="muted">Net promoter, verbatims, segments</span></td>
+                <td>Event + 7 days</td>
+                <td>PDF</td>
+                <td>Programme team</td>
+                <td>Pending</td>
+                <td><a href="#" class="link">Edit</a></td>
+            </tr>
+            </tbody>
+        </table>
+
+        <p style="margin-top: 32px;"><a href="#" class="btn btn-secondary btn-arrow">Build a new report</a></p>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">
+                    <span class="logo-mark"></span>
+                    EventFlow
+                </a>
+                <p>A deliberate platform for the people who plan gatherings.</p>
+            </div>
+            <div class="footer-col">
+                <h5>Platform</h5>
+                <ul>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="create-event.html">Create event</a></li>
+                    <li><a href="tickets.html">Ticketing</a></li>
+                    <li><a href="calendar.html">Calendar</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Organizers</h5>
+                <ul>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="reports.html">Analytics</a></li>
+                    <li><a href="marketing.html">Marketing</a></li>
+                    <li><a href="checkin.html">Check-in</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EventFlow Pty Ltd &middot; Adelaide, Australia</p>
+            <div class="footer-legal">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

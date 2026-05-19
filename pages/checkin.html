@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check-In — EventFlow</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="../index.html" class="logo">
+            <span class="logo-mark"></span>
+            EventFlow
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-ghost">Sign in</a>
+            <a href="create-event.html" class="btn btn-primary">Create event</a>
+        </div>
+    </div>
+</nav>
+
+<div class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a><span class="sep">/</span>
+            <a href="dashboard.html">Dashboard</a><span class="sep">/</span>
+            Check-in
+        </div>
+        <span class="eyebrow">Live · Southern Software Summit · Day 1</span>
+        <h1>Front-of-house check-in.</h1>
+        <p class="lede">Search by name, scan a QR code, or process walk-in registrations. Badges print automatically as attendees are confirmed.</p>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+
+        <!-- Live stats -->
+        <div class="stats-row">
+            <div class="stat-card">
+                <div class="stat-label">Checked in</div>
+                <div class="stat-value">612</div>
+                <div class="stat-change">of 847 expected</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Check-in rate</div>
+                <div class="stat-value">72.3%</div>
+                <div class="stat-change">On pace</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Walk-ins today</div>
+                <div class="stat-value">23</div>
+                <div class="stat-change">$11,155 added</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Badges printed</div>
+                <div class="stat-value">635</div>
+                <div class="stat-change">Queue: 0</div>
+            </div>
+        </div>
+
+        <div class="checkin-grid" style="margin-top: var(--space-lg);">
+
+            <!-- Search & list -->
+            <div class="checkin-panel">
+                <h3 style="font-size: 1.5rem; margin-bottom: var(--space-md);">Search attendees</h3>
+
+                <div class="checkin-search">
+                    <input type="text" placeholder="Search by name, email, or order number...">
+                    <button class="btn btn-primary">Search</button>
+                </div>
+
+                <div class="tag-row" style="margin-bottom: var(--space-md);">
+                    <span class="tag active">All (847)</span>
+                    <span class="tag">Checked in (612)</span>
+                    <span class="tag">Pending (235)</span>
+                    <span class="tag">VIP (24)</span>
+                </div>
+
+                <ul class="attendee-list">
+                    <li class="attendee-row">
+                        <div class="attendee-info">
+                            <div class="name">Elena Marchetti</div>
+                            <div class="meta">Full Pass · Order #A7-4421</div>
+                        </div>
+                        <button class="btn btn-accent" style="padding: 0.5rem 1rem; font-size: 0.8125rem;">Check in</button>
+                    </li>
+                    <li class="attendee-row">
+                        <div class="attendee-info">
+                            <div class="name">James O'Sullivan</div>
+                            <div class="meta">Single Day · Order #A7-4420</div>
+                        </div>
+                        <button class="btn btn-accent" style="padding: 0.5rem 1rem; font-size: 0.8125rem;">Check in</button>
+                    </li>
+                    <li class="attendee-row">
+                        <div class="attendee-info">
+                            <div class="name">Mateo Ferreira</div>
+                            <div class="meta">Patron · Order #A7-4418</div>
+                        </div>
+                        <span class="badge badge-success">Checked in 09:14</span>
+                    </li>
+                    <li class="attendee-row">
+                        <div class="attendee-info">
+                            <div class="name">Halinka Brzezinski</div>
+                            <div class="meta">Full Pass · Order #A7-4417</div>
+                        </div>
+                        <span class="badge badge-success">Checked in 09:18</span>
+                    </li>
+                    <li class="attendee-row">
+                        <div class="attendee-info">
+                            <div class="name">Theodore Whittaker</div>
+                            <div class="meta">Full Pass · Order #A7-4416</div>
+                        </div>
+                        <button class="btn btn-accent" style="padding: 0.5rem 1rem; font-size: 0.8125rem;">Check in</button>
+                    </li>
+                    <li class="attendee-row">
+                        <div class="attendee-info">
+                            <div class="name">Yuki Nakamura</div>
+                            <div class="meta">Patron · Order #A7-4415</div>
+                        </div>
+                        <span class="badge badge-success">Checked in 09:22</span>
+                    </li>
+                    <li class="attendee-row">
+                        <div class="attendee-info">
+                            <div class="name">Olufemi Adeyemi</div>
+                            <div class="meta">Full Pass · Order #A7-4414</div>
+                        </div>
+                        <button class="btn btn-accent" style="padding: 0.5rem 1rem; font-size: 0.8125rem;">Check in</button>
+                    </li>
+                </ul>
+
+                <div style="display: flex; gap: 0.5rem; margin-top: var(--space-lg); padding-top: var(--space-md); border-top: 1px solid var(--line);">
+                    <button class="btn btn-secondary">Scan QR code</button>
+                    <button class="btn btn-secondary">+ Walk-in registration</button>
+                </div>
+            </div>
+
+            <!-- Badge preview -->
+            <div class="badge-preview">
+                <h3 style="font-size: 1.25rem; margin-bottom: var(--space-md);">Badge preview</h3>
+
+                <div class="badge-card">
+                    <div class="badge-card-header">
+                        <div class="badge-card-event">Southern Software Summit 2026</div>
+                        <div class="badge-card-logo">EventFlow</div>
+                    </div>
+
+                    <div class="badge-card-name">Elena<br>Marchetti</div>
+                    <div class="badge-card-role">Senior Product Engineer</div>
+                    <div class="badge-card-company">Canva · Sydney</div>
+
+                    <div class="badge-card-footer">
+                        <span class="badge-tier">Full Pass</span>
+                        <div class="badge-qr"></div>
+                    </div>
+                </div>
+
+                <div style="margin-top: var(--space-md); display: flex; gap: 0.5rem;">
+                    <button class="btn btn-primary" style="flex: 1; justify-content: center;">Print badge</button>
+                    <button class="btn btn-secondary">Re-print</button>
+                </div>
+
+                <div style="margin-top: var(--space-md); padding-top: var(--space-md); border-top: 1px solid var(--line);">
+                    <div class="stat-label" style="margin-bottom: 0.5rem;">Printer status</div>
+                    <p style="font-size: 0.875rem; margin: 0;">
+                        <span class="badge badge-success">Connected</span>
+                        Brother QL-820NWB &middot; Tray full
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-bottom" style="border-top: none;">
+            <p>&copy; 2026 EventFlow Pty Ltd · Adelaide, Australia</p>
+            <div class="footer-legal">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

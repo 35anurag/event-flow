@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in — EventFlow</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="auth-body">
+
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="../index.html" class="logo">
+            <span class="logo-mark"></span>
+            EventFlow
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="register.html" class="btn btn-primary">Create account</a>
+        </div>
+    </div>
+</nav>
+
+<section class="auth-wrap">
+    <div class="auth-card">
+        <span class="eyebrow">Welcome back</span>
+        <h1>Sign in to <span class="italic">EventFlow</span>.</h1>
+        <p class="auth-lede">If you've forgotten which email you used, try the address that received your last ticket confirmation.</p>
+
+        <form class="auth-form">
+            <div class="form-group full">
+                <label class="form-label" for="email">Email address</label>
+                <input type="email" id="email" class="form-input" placeholder="you@studio.com.au" value="">
+            </div>
+            <div class="form-group full">
+                <label class="form-label" for="password">Password</label>
+                <input type="password" id="password" class="form-input" placeholder="At least twelve characters" value="">
+                <a href="#" class="form-help-link">Forgot password &rarr;</a>
+            </div>
+            <div class="form-group full form-check-row">
+                <label class="check-row">
+                    <input type="checkbox" checked>
+                    <span>Keep me signed in on this device</span>
+                </label>
+            </div>
+            <div class="form-group full">
+                <a href="dashboard.html" class="btn btn-primary btn-block btn-arrow">Sign in</a>
+            </div>
+        </form>
+
+        <div class="auth-divider"><span>or continue with</span></div>
+
+        <div class="auth-providers">
+            <a href="#" class="btn btn-secondary btn-block">Continue with Google</a>
+            <a href="#" class="btn btn-secondary btn-block">Continue with Microsoft</a>
+            <a href="#" class="btn btn-secondary btn-block">Single sign-on (SAML)</a>
+        </div>
+
+        <p class="auth-foot">
+            New to the platform? <a href="register.html">Create an account &rarr;</a>
+        </p>
+    </div>
+
+    <aside class="auth-aside">
+        <span class="eyebrow eyebrow-light">Issue No. 47 &mdash; Spring 2026</span>
+        <blockquote class="auth-quote">
+            <p>"We moved from three vendors to one, and the time we used to spend reconciling reports went to writing the programme. The events are better. The work is calmer."</p>
+            <cite>&mdash; Marigold Easterbrook<br>Programme Director, Atlas Conferences</cite>
+        </blockquote>
+        <div class="auth-stats">
+            <div>
+                <div class="auth-stat-num">14,200+</div>
+                <span>events run</span>
+            </div>
+            <div>
+                <div class="auth-stat-num">2.3M</div>
+                <span>tickets issued</span>
+            </div>
+        </div>
+    </aside>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Event — EventFlow</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="../index.html" class="logo">
+            <span class="logo-mark"></span>
+            EventFlow
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-ghost">Sign in</a>
+            <a href="register.html" class="btn btn-primary">Get started</a>
+        </div>
+    </div>
+</nav>
+
+<div class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a><span class="sep">/</span>
+            <a href="dashboard.html">Dashboard</a><span class="sep">/</span>
+            Create event
+        </div>
+        <span class="eyebrow">Step 1 of 4 · Basic information</span>
+        <h1>Create a new event.</h1>
+        <p class="lede">Tell us about your event. You can always come back and refine these details. Required fields are marked with an asterisk.</p>
+    </div>
+</div>
+
+<section>
+    <div class="container-narrow">
+        <form>
+            <div style="background: var(--paper); border: 1px solid var(--line); padding: var(--space-lg);">
+
+                <h3 style="font-size: 1.5rem; margin-bottom: var(--space-md); padding-bottom: var(--space-sm); border-bottom: 1px solid var(--line);">Basic information</h3>
+
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <label class="form-label" for="event-name">Event name *</label>
+                        <input class="form-input" id="event-name" type="text" placeholder="e.g. The Southern Software Summit">
+                    </div>
+
+                    <div class="form-group full">
+                        <label class="form-label" for="event-tagline">Short tagline</label>
+                        <input class="form-input" id="event-tagline" type="text" placeholder="A single sentence about your event">
+                        <p class="form-help">Appears beneath the event name in listings and search results.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="category">Category *</label>
+                        <select class="form-select" id="category">
+                            <option>Technology</option>
+                            <option>Design</option>
+                            <option>Business</option>
+                            <option>Health &amp; Wellness</option>
+                            <option>Arts &amp; Culture</option>
+                            <option>Education</option>
+                            <option>Food &amp; Drink</option>
+                            <option>Music</option>
+                            <option>Sports</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="format">Format *</label>
+                        <select class="form-select" id="format">
+                            <option>In-person</option>
+                            <option>Online</option>
+                            <option>Hybrid</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full">
+                        <label class="form-label" for="description">Description *</label>
+                        <textarea class="form-textarea" id="description" placeholder="Describe what attendees will experience. Markdown supported."></textarea>
+                    </div>
+                </div>
+
+                <h3 style="font-size: 1.5rem; margin: var(--space-xl) 0 var(--space-md); padding-bottom: var(--space-sm); border-bottom: 1px solid var(--line);">Date &amp; location</h3>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label class="form-label" for="start-date">Start date *</label>
+                        <input class="form-input" id="start-date" type="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="end-date">End date *</label>
+                        <input class="form-input" id="end-date" type="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="start-time">Start time</label>
+                        <input class="form-input" id="start-time" type="time">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="end-time">End time</label>
+                        <input class="form-input" id="end-time" type="time">
+                    </div>
+
+                    <div class="form-group full">
+                        <label class="form-label" for="venue">Venue name</label>
+                        <input class="form-input" id="venue" type="text" placeholder="e.g. Adelaide Convention Centre">
+                    </div>
+
+                    <div class="form-group full">
+                        <label class="form-label" for="address">Street address</label>
+                        <input class="form-input" id="address" type="text" placeholder="Street, suburb, postcode">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="city">City</label>
+                        <input class="form-input" id="city" type="text" placeholder="Adelaide">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="country">Country</label>
+                        <select class="form-select" id="country">
+                            <option>Australia</option>
+                            <option>New Zealand</option>
+                            <option>United Kingdom</option>
+                            <option>United States</option>
+                            <option>Canada</option>
+                        </select>
+                    </div>
+                </div>
+
+                <h3 style="font-size: 1.5rem; margin: var(--space-xl) 0 var(--space-md); padding-bottom: var(--space-sm); border-bottom: 1px solid var(--line);">Capacity &amp; visibility</h3>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label class="form-label" for="capacity">Maximum capacity</label>
+                        <input class="form-input" id="capacity" type="number" placeholder="500">
+                        <p class="form-help">Leave blank for unlimited.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="visibility">Listing visibility</label>
+                        <select class="form-select" id="visibility">
+                            <option>Public &mdash; listed in the EventFlow directory</option>
+                            <option>Unlisted &mdash; reachable by direct link only</option>
+                            <option>Private &mdash; invitation required</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 1rem; margin-top: var(--space-lg); padding-top: var(--space-md); border-top: 1px solid var(--line);">
+                    <button type="button" class="btn btn-secondary">Save draft</button>
+                    <button type="submit" class="btn btn-primary btn-arrow">Continue to ticketing</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-bottom" style="border-top: none;">
+            <p>&copy; 2026 EventFlow Pty Ltd · Adelaide, Australia</p>
+            <div class="footer-legal">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickets — EventFlow</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="../index.html" class="logo">
+            <span class="logo-mark"></span>
+            EventFlow
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="tickets.html" class="active">Tickets</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-ghost">Sign in</a>
+            <a href="create-event.html" class="btn btn-primary">Create event</a>
+        </div>
+    </div>
+</nav>
+
+<div class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a><span class="sep">/</span>
+            <a href="event-detail.html">Southern Software Summit</a><span class="sep">/</span>
+            Tickets
+        </div>
+        <span class="eyebrow">Registration · 14&ndash;16 June 2026</span>
+        <h1>Choose your ticket.</h1>
+        <p class="lede">Three tiers, transparent pricing. All prices in Australian dollars and inclusive of GST. Refunds available up to fourteen days before the event.</p>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <div class="ticket-grid">
+
+            <div class="ticket">
+                <div class="ticket-tier">Tier 01 · Standard</div>
+                <h3>Single day</h3>
+                <div class="ticket-price">
+                    <span class="ticket-price-currency">$</span>185
+                </div>
+                <p class="ticket-description">Access to one day of your choice. Perfect for those with limited time or local attendance.</p>
+                <ul>
+                    <li>One day of sessions</li>
+                    <li>Sponsor expo access</li>
+                    <li>Catered lunch and coffee</li>
+                    <li>30-day session recordings</li>
+                </ul>
+                <a href="#purchase" class="btn btn-secondary">Select ticket</a>
+            </div>
+
+            <div class="ticket featured">
+                <div class="ticket-tier">Tier 02 · Most Popular</div>
+                <h3>Full pass</h3>
+                <div class="ticket-price">
+                    <span class="ticket-price-currency">$</span>485
+                </div>
+                <p class="ticket-description">Complete three-day experience including the closing dinner and twelve months of on-demand access.</p>
+                <ul>
+                    <li>All three days of sessions</li>
+                    <li>Sponsor expo access</li>
+                    <li>All meals and coffee</li>
+                    <li>Long-table closing dinner</li>
+                    <li>12-month session recordings</li>
+                    <li>Networking app access</li>
+                </ul>
+                <a href="#purchase" class="btn btn-accent">Select ticket</a>
+            </div>
+
+            <div class="ticket">
+                <div class="ticket-tier">Tier 03 · Patron</div>
+                <h3>Patron pass</h3>
+                <div class="ticket-price">
+                    <span class="ticket-price-currency">$</span>1,250
+                </div>
+                <p class="ticket-description">Full access plus exclusive speaker dinners, reserved seating, and a private workshop on the morning of Day One.</p>
+                <ul>
+                    <li>Everything in Full Pass</li>
+                    <li>Reserved front-row seating</li>
+                    <li>Speaker dinner invitation</li>
+                    <li>Private workshop access</li>
+                    <li>Lifetime recordings access</li>
+                    <li>EventFlow Patron membership</li>
+                </ul>
+                <a href="#purchase" class="btn btn-secondary">Select ticket</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Checkout form -->
+<section id="purchase" style="background: var(--paper-warm); border-top: 1px solid var(--line);">
+    <div class="container-narrow">
+        <span class="eyebrow">Checkout</span>
+        <h2 style="margin: var(--space-sm) 0 var(--space-lg);">Complete your <span class="italic">registration</span>.</h2>
+
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--space-lg);" class="checkin-grid">
+            <form>
+                <div style="background: var(--paper); border: 1px solid var(--line); padding: var(--space-lg);">
+
+                    <h4 style="font-size: 1.125rem; margin-bottom: var(--space-md);">Attendee details</h4>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="first">First name *</label>
+                            <input class="form-input" id="first" type="text">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="last">Last name *</label>
+                            <input class="form-input" id="last" type="text">
+                        </div>
+                        <div class="form-group full">
+                            <label class="form-label" for="email">Email *</label>
+                            <input class="form-input" id="email" type="email" placeholder="you@company.com">
+                            <p class="form-help">Your ticket and check-in QR code will be sent here.</p>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="company">Company / Organization</label>
+                            <input class="form-input" id="company" type="text">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="role">Job title</label>
+                            <input class="form-input" id="role" type="text">
+                        </div>
+                        <div class="form-group full">
+                            <label class="form-label" for="dietary">Dietary requirements</label>
+                            <input class="form-input" id="dietary" type="text" placeholder="e.g. Vegetarian, gluten-free">
+                        </div>
+                    </div>
+
+                    <h4 style="font-size: 1.125rem; margin: var(--space-lg) 0 var(--space-md);">Payment</h4>
+
+                    <div class="form-grid">
+                        <div class="form-group full">
+                            <label class="form-label" for="card">Card number *</label>
+                            <input class="form-input" id="card" type="text" placeholder="4242 4242 4242 4242">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="expiry">Expiry *</label>
+                            <input class="form-input" id="expiry" type="text" placeholder="MM / YY">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="cvc">CVC *</label>
+                            <input class="form-input" id="cvc" type="text" placeholder="123">
+                        </div>
+                        <div class="form-group full">
+                            <label class="form-label" for="promo">Promo code</label>
+                            <input class="form-input" id="promo" type="text" placeholder="Optional">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-arrow" style="margin-top: var(--space-md); width: 100%; justify-content: center;">Pay $485 AUD</button>
+
+                    <p class="form-help" style="text-align: center; margin-top: var(--space-md);">Secured by Stripe. Your details are encrypted and never stored on our servers.</p>
+                </div>
+            </form>
+
+            <aside>
+                <div style="background: var(--paper); border: 1px solid var(--line); padding: var(--space-md); position: sticky; top: 100px;">
+                    <h4 style="font-size: 1rem; margin-bottom: var(--space-md);">Order summary</h4>
+
+                    <div style="display: flex; justify-content: space-between; padding: 0.75rem 0; border-bottom: 1px solid var(--line);">
+                        <div>
+                            <div style="font-weight: 500; font-size: 0.9375rem;">Full pass</div>
+                            <div style="font-size: 0.8125rem; color: var(--ink-light); margin-top: 0.25rem;">Southern Software Summit</div>
+                        </div>
+                        <div style="font-family: var(--font-display); font-weight: 500;">$485.00</div>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; padding: 0.75rem 0; border-bottom: 1px solid var(--line); font-size: 0.875rem;">
+                        <span>Subtotal</span>
+                        <span>$440.91</span>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; padding: 0.75rem 0; border-bottom: 1px solid var(--line); font-size: 0.875rem;">
+                        <span>GST (10%)</span>
+                        <span>$44.09</span>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; padding: var(--space-md) 0 0; font-family: var(--font-display); font-size: 1.5rem; font-weight: 500;">
+                        <span>Total</span>
+                        <span>$485.00</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-bottom" style="border-top: none;">
+            <p>&copy; 2026 EventFlow Pty Ltd · Adelaide, Australia</p>
+            <div class="footer-legal">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

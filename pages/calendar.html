@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar — EventFlow</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+    <div class="nav-inner">
+        <a href="../index.html" class="logo">
+            <span class="logo-mark"></span>
+            EventFlow
+        </a>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="calendar.html" class="active">Calendar</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="agenda.html">Agenda</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-ghost">Sign in</a>
+            <a href="create-event.html" class="btn btn-primary">Create event</a>
+        </div>
+    </div>
+</nav>
+
+<div class="page-header">
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a><span class="sep">/</span>Calendar
+        </div>
+        <span class="eyebrow">Month view · June 2026</span>
+        <h1>Event calendar.</h1>
+        <p class="lede">A monthly overview of all upcoming events across your organization. Click any date to see the full daily schedule, or switch to week or list view.</p>
+
+        <div class="tag-row">
+            <span class="tag active">Month</span>
+            <span class="tag">Week</span>
+            <span class="tag">Day</span>
+            <span class="tag">List</span>
+        </div>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <div class="calendar-wrap">
+            <div class="calendar-controls">
+                <h3>June 2026</h3>
+                <div class="calendar-nav">
+                    <button class="cal-btn">Today</button>
+                    <button class="cal-btn">&larr;</button>
+                    <button class="cal-btn">&rarr;</button>
+                </div>
+            </div>
+
+            <div class="calendar-grid">
+                <div class="cal-day-name">Mon</div>
+                <div class="cal-day-name">Tue</div>
+                <div class="cal-day-name">Wed</div>
+                <div class="cal-day-name">Thu</div>
+                <div class="cal-day-name">Fri</div>
+                <div class="cal-day-name">Sat</div>
+                <div class="cal-day-name">Sun</div>
+
+                <!-- Week 1 -->
+                <div class="cal-cell muted"><span class="cal-date">26</span></div>
+                <div class="cal-cell muted"><span class="cal-date">27</span></div>
+                <div class="cal-cell muted"><span class="cal-date">28</span></div>
+                <div class="cal-cell muted"><span class="cal-date">29</span></div>
+                <div class="cal-cell muted"><span class="cal-date">30</span></div>
+                <div class="cal-cell muted"><span class="cal-date">31</span></div>
+                <div class="cal-cell"><span class="cal-date">1</span></div>
+
+                <!-- Week 2 -->
+                <div class="cal-cell"><span class="cal-date">2</span></div>
+                <div class="cal-cell"><span class="cal-date">3</span></div>
+                <div class="cal-cell">
+                    <span class="cal-date">4</span>
+                    <div class="cal-event accent">Product Roadmap Q3</div>
+                </div>
+                <div class="cal-cell"><span class="cal-date">5</span></div>
+                <div class="cal-cell">
+                    <span class="cal-date">6</span>
+                    <div class="cal-event sage">Design Critique</div>
+                </div>
+                <div class="cal-cell"><span class="cal-date">7</span></div>
+                <div class="cal-cell"><span class="cal-date">8</span></div>
+
+                <!-- Week 3 -->
+                <div class="cal-cell"><span class="cal-date">9</span></div>
+                <div class="cal-cell">
+                    <span class="cal-date">10</span>
+                    <div class="cal-event">Speaker Briefing</div>
+                </div>
+                <div class="cal-cell"><span class="cal-date">11</span></div>
+                <div class="cal-cell"><span class="cal-date">12</span></div>
+                <div class="cal-cell"><span class="cal-date">13</span></div>
+                <div class="cal-cell today">
+                    <span class="cal-date">14</span>
+                    <div class="cal-event accent">Summit Day 1</div>
+                    <div class="cal-event">Keynote 9:00am</div>
+                </div>
+                <div class="cal-cell">
+                    <span class="cal-date">15</span>
+                    <div class="cal-event accent">Summit Day 2</div>
+                    <div class="cal-event">Workshops</div>
+                </div>
+
+                <!-- Week 4 -->
+                <div class="cal-cell">
+                    <span class="cal-date">16</span>
+                    <div class="cal-event accent">Summit Day 3</div>
+                    <div class="cal-event gold">Closing Dinner</div>
+                </div>
+                <div class="cal-cell"><span class="cal-date">17</span></div>
+                <div class="cal-cell"><span class="cal-date">18</span></div>
+                <div class="cal-cell"><span class="cal-date">19</span></div>
+                <div class="cal-cell"><span class="cal-date">20</span></div>
+                <div class="cal-cell"><span class="cal-date">21</span></div>
+                <div class="cal-cell">
+                    <span class="cal-date">22</span>
+                    <div class="cal-event sage">Typography Intensive</div>
+                </div>
+
+                <!-- Week 5 -->
+                <div class="cal-cell"><span class="cal-date">23</span></div>
+                <div class="cal-cell"><span class="cal-date">24</span></div>
+                <div class="cal-cell">
+                    <span class="cal-date">25</span>
+                    <div class="cal-event">Sponsor Meeting</div>
+                </div>
+                <div class="cal-cell"><span class="cal-date">26</span></div>
+                <div class="cal-cell"><span class="cal-date">27</span></div>
+                <div class="cal-cell">
+                    <span class="cal-date">28</span>
+                    <div class="cal-event gold">Founders Salon</div>
+                </div>
+                <div class="cal-cell"><span class="cal-date">29</span></div>
+
+                <!-- Week 6 -->
+                <div class="cal-cell"><span class="cal-date">30</span></div>
+                <div class="cal-cell muted"><span class="cal-date">1</span></div>
+                <div class="cal-cell muted"><span class="cal-date">2</span></div>
+                <div class="cal-cell muted">
+                    <span class="cal-date">3</span>
+                    <div class="cal-event accent">Founders Roundtable</div>
+                </div>
+                <div class="cal-cell muted"><span class="cal-date">4</span></div>
+                <div class="cal-cell muted"><span class="cal-date">5</span></div>
+                <div class="cal-cell muted"><span class="cal-date">6</span></div>
+            </div>
+        </div>
+
+        <!-- Upcoming list below -->
+        <div style="margin-top: var(--space-xl);">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Next seven days</span>
+                    <h2 style="font-size: 2rem;">What's coming up.</h2>
+                </div>
+            </div>
+
+            <div style="background: var(--paper); border: 1px solid var(--line);">
+                <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: var(--space-md); padding: var(--space-md); border-bottom: 1px solid var(--line); align-items: center;">
+                    <div>
+                        <div style="font-family: var(--font-display); font-size: 2.5rem; font-weight: 400; line-height: 0.85;">14</div>
+                        <div style="font-family: var(--font-mono); font-size: 0.6875rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-top: 0.25rem;">Sat · June</div>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 1.125rem; margin-bottom: 0.25rem;">Southern Software Summit &mdash; Day 1</h4>
+                        <p style="font-size: 0.875rem; color: var(--ink-light); margin: 0;">Adelaide Convention Centre · 08:30 ACST · 1,200 expected</p>
+                    </div>
+                    <span class="badge badge-info">Conference</span>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: var(--space-md); padding: var(--space-md); border-bottom: 1px solid var(--line); align-items: center;">
+                    <div>
+                        <div style="font-family: var(--font-display); font-size: 2.5rem; font-weight: 400; line-height: 0.85;">15</div>
+                        <div style="font-family: var(--font-mono); font-size: 0.6875rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-top: 0.25rem;">Sun · June</div>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 1.125rem; margin-bottom: 0.25rem;">Southern Software Summit &mdash; Day 2 (Workshops)</h4>
+                        <p style="font-size: 0.875rem; color: var(--ink-light); margin: 0;">Adelaide Convention Centre · 09:00 ACST · 800 expected</p>
+                    </div>
+                    <span class="badge badge-info">Conference</span>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: var(--space-md); padding: var(--space-md); border-bottom: 1px solid var(--line); align-items: center;">
+                    <div>
+                        <div style="font-family: var(--font-display); font-size: 2.5rem; font-weight: 400; line-height: 0.85;">16</div>
+                        <div style="font-family: var(--font-mono); font-size: 0.6875rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-top: 0.25rem;">Mon · June</div>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 1.125rem; margin-bottom: 0.25rem;">Summit Closing Dinner &mdash; Long-Table</h4>
+                        <p style="font-size: 0.875rem; color: var(--ink-light); margin: 0;">Adelaide Botanic Garden · 18:30 ACST · 240 guests</p>
+                    </div>
+                    <span class="badge badge-warning">Social</span>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 120px 1fr auto; gap: var(--space-md); padding: var(--space-md); align-items: center;">
+                    <div>
+                        <div style="font-family: var(--font-display); font-size: 2.5rem; font-weight: 400; line-height: 0.85;">22</div>
+                        <div style="font-family: var(--font-mono); font-size: 0.6875rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-top: 0.25rem;">Sun · June</div>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 1.125rem; margin-bottom: 0.25rem;">Editorial Typography Intensive</h4>
+                        <p style="font-size: 0.875rem; color: var(--ink-light); margin: 0;">Studio Kingfisher, Fitzroy · 10:00 AEST · 24 participants</p>
+                    </div>
+                    <span class="badge badge-success">Workshop</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-bottom" style="border-top: none;">
+            <p>&copy; 2026 EventFlow Pty Ltd · Adelaide, Australia</p>
+            <div class="footer-legal">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
